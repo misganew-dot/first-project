@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>የዕለት ሥራ ዝርዝር</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="todo-box">
+    <h1>የዛሬ ሥራዎቼ</h1>
+    <p class="subtitle">የሚሰሩትን ነገር ይጻፉ እና አክል ይበሉ</p>
+
+    <form id="todo-form" class="input-group">
+      <input
+        type="text"
+        id="todo-input"
+        placeholder="ለምሳሌ፦ ኮድ መለማመድ..."
+        required
+      />
+      <button type="submit">አክል</button>
+    </form>
+
+    <ul id="todo-list" class="todo-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
